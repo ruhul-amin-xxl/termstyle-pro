@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "termstyle-pro"
-version = "2.0.0"
+version = "1.0.0"
 description = "Termux font & color scheme changer with 91 themes, TUI menu, offline fonts, font manager, backup/restore"
 readme = "README.md"
 license = { text = "MIT" }
