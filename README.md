@@ -1,5 +1,13 @@
 # TermStyle Pro
 
+**Make Termux beautiful in 30 seconds** — 91 themes and 20 fonts, fully offline, zero dependencies.
+
+```bash
+pkg install -y python git && git clone https://github.com/ruhul-amin-xxl/termstyle-pro && cd termstyle-pro && ./install.sh && termstyle
+```
+
+Pick a theme with the arrow keys, then press Enter.
+
 **The ultimate Termux styling tool** — interactive menu, **91 themes**,
 **20 fonts bundled fully offline**, prompt styles, cursor styles,
 extra-keys presets, backup/restore. Pure Python standard library,
